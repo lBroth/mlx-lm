@@ -1,0 +1,367 @@
+{
+ "model": "NexVeridian/Qwen3-Coder-Next-3bit",
+ "gates": {
+  "echo": {
+   "ok": true,
+   "wall_s": 52.7,
+   "detail": {},
+   "K": 16,
+   "ng": [
+    10,
+    6
+   ],
+   "limit": 164,
+   "dataset": "humaneval",
+   "repeats": 3,
+   "timestamp": "2026-07-10T23:26:50"
+  },
+  "identity": {
+   "ok": true,
+   "wall_s": 39.7,
+   "detail": {
+    "verbatim-small": {
+     "identical": true,
+     "gap": null
+    },
+    "edit-small": {
+     "identical": true,
+     "gap": null
+    },
+    "verbatim-big": {
+     "identical": true,
+     "gap": null
+    },
+    "edit-big": {
+     "identical": true,
+     "gap": null
+    },
+    "scratch": {
+     "identical": false,
+     "gap": 0.375
+    }
+   },
+   "K": 16,
+   "ng": [
+    10,
+    6
+   ],
+   "limit": 164,
+   "dataset": "humaneval",
+   "repeats": 3,
+   "timestamp": "2026-07-25T17:15:02"
+  },
+  "baseline": {
+   "ok": true,
+   "wall_s": 29.5,
+   "detail": {
+    "edit-big": {
+     "stream": 73.6,
+     "vanilla": 71.5
+    },
+    "scratch": {
+     "stream": 76.3,
+     "vanilla": 76.6
+    }
+   },
+   "K": 16,
+   "ng": [
+    10,
+    6
+   ],
+   "limit": 164,
+   "dataset": "humaneval",
+   "repeats": 3,
+   "timestamp": "2026-07-10T23:26:50"
+  },
+  "bench": {
+   "ok": true,
+   "wall_s": 38.4,
+   "detail": {
+    "verbatim-small": {
+     "vanilla": 81.8,
+     "pld": 257.2,
+     "x": 3.15,
+     "accept": 96.1
+    },
+    "edit-small": {
+     "vanilla": 82.5,
+     "pld": 172.3,
+     "x": 2.09,
+     "accept": 75.6
+    },
+    "verbatim-big": {
+     "vanilla": 82.2,
+     "pld": 297.1,
+     "x": 3.62,
+     "accept": 95.5
+    },
+    "edit-big": {
+     "vanilla": 81.8,
+     "pld": 254.7,
+     "x": 3.11,
+     "accept": 88.6
+    },
+    "scratch": {
+     "vanilla": 83.3,
+     "pld": 86.4,
+     "x": 1.04,
+     "accept": 44.8
+    }
+   },
+   "K": 16,
+   "ng": [
+    10,
+    6
+   ],
+   "limit": 164,
+   "dataset": "humaneval",
+   "repeats": 3,
+   "timestamp": "2026-07-25T17:15:02"
+  },
+  "sweep": {
+   "ok": true,
+   "wall_s": 48.7,
+   "detail": [
+    {
+     "case": "edit-big",
+     "K": 8,
+     "ng": "10..6",
+     "x": 3.09
+    },
+    {
+     "case": "edit-big",
+     "K": 16,
+     "ng": "10..6",
+     "x": 3.09
+    },
+    {
+     "case": "edit-big",
+     "K": 24,
+     "ng": "10..6",
+     "x": 3.09
+    },
+    {
+     "case": "edit-big",
+     "K": 16,
+     "ng": "8..8",
+     "x": 2.06
+    },
+    {
+     "case": "scratch",
+     "K": 8,
+     "ng": "10..6",
+     "x": 1.04
+    },
+    {
+     "case": "scratch",
+     "K": 16,
+     "ng": "10..6",
+     "x": 1.04
+    },
+    {
+     "case": "scratch",
+     "K": 24,
+     "ng": "10..6",
+     "x": 1.04
+    },
+    {
+     "case": "scratch",
+     "K": 16,
+     "ng": "8..8",
+     "x": 1.04
+    }
+   ],
+   "K": 16,
+   "ng": [
+    10,
+    6
+   ],
+   "limit": 164,
+   "dataset": "humaneval",
+   "repeats": 3,
+   "timestamp": "2026-07-03T20:54:03"
+  },
+  "adversarial": {
+   "ok": true,
+   "wall_s": 72.6,
+   "detail": {
+    "long-16k": {
+     "prompt": 12169,
+     "x": 3.18,
+     "identical": true
+    },
+    "repetitive": {
+     "x": 1.75,
+     "rollbacks": 66,
+     "identical": true
+    },
+    "boundary-tiny": true,
+    "boundary-mt1": true
+   },
+   "K": 16,
+   "ng": [
+    10,
+    6
+   ],
+   "limit": 164,
+   "dataset": "humaneval",
+   "repeats": 3,
+   "timestamp": "2026-07-03T20:54:03"
+  },
+  "editbench": {
+   "ok": true,
+   "wall_s": 527.5,
+   "detail": [
+    {
+     "file": "gdn_reference.py",
+     "prompt": 1286,
+     "x": 2.75
+    },
+    {
+     "file": "verify_economics.py",
+     "prompt": 580,
+     "x": 2.94
+    },
+    {
+     "file": "topk_sweep.py",
+     "prompt": 800,
+     "x": 3.46
+    },
+    {
+     "file": "gdn_chunkwise.py",
+     "prompt": 2008,
+     "x": 3.35
+    },
+    {
+     "file": "batch_scaling.py",
+     "prompt": 476,
+     "x": 2.94
+    },
+    {
+     "file": "benchmark_humaneval.py",
+     "prompt": 2811,
+     "x": 3.36
+    },
+    {
+     "file": "prompt_lookup.py",
+     "prompt": 4464,
+     "x": 3.79
+    }
+   ],
+   "K": 16,
+   "ng": [
+    10,
+    6
+   ],
+   "limit": 164,
+   "dataset": "humaneval",
+   "repeats": 3,
+   "timestamp": "2026-07-03T20:54:03"
+  },
+  "quality": {
+   "ok": true,
+   "wall_s": 557.1,
+   "detail": {
+    "n": 164,
+    "vanilla": 144,
+    "pld": 144,
+    "diverged": 34,
+    "v_only": 0,
+    "p_only": 0
+   },
+   "K": 16,
+   "ng": [
+    10,
+    6
+   ],
+   "limit": 164,
+   "dataset": "humaneval",
+   "repeats": 3,
+   "timestamp": "2026-07-03T20:54:03"
+  },
+  "needle": {
+   "ok": true,
+   "wall_s": 86.5,
+   "detail": {
+    "L16384": {
+     "vanilla": 8,
+     "pld": 8
+    },
+    "L32768": {
+     "vanilla": 8,
+     "pld": 8
+    }
+   },
+   "K": 16,
+   "ng": [
+    10,
+    6
+   ],
+   "limit": 164,
+   "dataset": "humaneval",
+   "repeats": 3,
+   "timestamp": "2026-07-03T20:54:03"
+  },
+  "longgen": {
+   "ok": true,
+   "wall_s": 157.6,
+   "detail": {
+    "triple-reproduce": {
+     "tokens": 1616,
+     "rollbacks": 2,
+     "x": 3.75,
+     "pld_divergence": null,
+     "vanilla_self_divergence": null,
+     "pld_deterministic": true
+    },
+    "big-rename": {
+     "tokens": 2830,
+     "rollbacks": 35,
+     "x": 2.3,
+     "pld_divergence": 2525,
+     "vanilla_self_divergence": 2505,
+     "pld_deterministic": true
+    }
+   },
+   "K": 16,
+   "ng": [
+    10,
+    6
+   ],
+   "limit": 164,
+   "dataset": "humaneval",
+   "repeats": 3,
+   "timestamp": "2026-07-03T20:54:03"
+  },
+  "dist": {
+   "ok": true,
+   "wall_s": 121.9,
+   "detail": {
+    "81910": {
+     "v": 156,
+     "p": 151,
+     "z": 0.34
+    },
+    "198": {
+     "v": 11,
+     "p": 9,
+     "z": 0.45
+    },
+    "271": {
+     "v": 6,
+     "p": 5,
+     "z": 0.3
+    }
+   },
+   "K": 16,
+   "ng": [
+    10,
+    6
+   ],
+   "limit": 164,
+   "dataset": "humaneval",
+   "repeats": 3,
+   "timestamp": "2026-07-03T20:54:03"
+  }
+ }
+}
